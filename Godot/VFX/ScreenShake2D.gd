@@ -1,4 +1,4 @@
-class_name CameraShaker
+class_name ScreenShake2D
 extends Node
 @export_category("Camera Setup")
 @export var target_camera:Camera2D
